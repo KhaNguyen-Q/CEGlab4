@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#121C2F"/>
+      <stop offset="100%" stop-color="#0A1524"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3DDC84" stop-opacity="0.0"/>
+      <stop offset="50%" stop-color="#3DDC84" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3DDC84" stop-opacity="0.0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#grid)"/>
+  <circle cx="980" cy="90" r="160" fill="#3DDC84" fill-opacity="0.10"/>
+  <circle cx="1080" cy="300" r="120" fill="#3DDC84" fill-opacity="0.08"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#glow)"/>
+  <text x="48" y="78" fill="#3DDC84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" letter-spacing="3">PRODUCT README</text>
+  <text x="48" y="130" fill="#F4F7FB" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="48" font-weight="700">STM32 Embedded Systems</text>
+  <text x="48" y="168" fill="#9AA8BC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20">Bare-metal Cortex-M · interrupt-driven apps · modular drivers</text>
+  
+        <rect x="48" y="168" rx="6" ry="6" width="26" height="28" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)"/>
+        <text x="58" y="187" fill="#D7DEE8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">C</text>
+        <rect x="84" y="168" rx="6" ry="6" width="114" height="28" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)"/>
+        <text x="94" y="187" fill="#D7DEE8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">ARM Assembly</text>
+        <rect x="208" y="168" rx="6" ry="6" width="50" height="28" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)"/>
+        <text x="218" y="187" fill="#D7DEE8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">GPIO</text>
+        <rect x="268" y="168" rx="6" ry="6" width="42" height="28" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)"/>
+        <text x="278" y="187" fill="#D7DEE8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">I2C</text>
+        <rect x="320" y="168" rx="6" ry="6" width="42" height="28" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)"/>
+        <text x="330" y="187" fill="#D7DEE8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">SPI</text>
+        <rect x="372" y="168" rx="6" ry="6" width="42" height="28" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)"/>
+        <text x="382" y="187" fill="#D7DEE8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">ADC</text>
+        <rect x="424" y="168" rx="6" ry="6" width="42" height="28" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)"/>
+        <text x="434" y="187" fill="#D7DEE8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">PWM</text>
+        <rect x="476" y="168" rx="6" ry="6" width="42" height="28" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)"/>
+        <text x="486" y="187" fill="#D7DEE8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">FSM</text>
+  <text x="48" y="380" fill="#6E7C90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">github.com/KhaNguyen-Q</text>
+</svg>
