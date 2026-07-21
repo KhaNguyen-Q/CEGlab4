@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+  <rect width="100%" height="100%" fill="#0B1220"/>
+  <text x="40" y="48" fill="#F4F7FB" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">System Architecture</text>
+
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#3DDC84"/></marker></defs>
+<text x="40" y="80" fill="#3DDC84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="1">APPLICATION LAYER</text>
+<rect x="40" y="96" width="192" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="136.0" y="126" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Alarm FSM</text>
+<rect x="244" y="96" width="192" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="340.0" y="126" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Linear Pong</text>
+<rect x="448" y="96" width="192" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="544.0" y="126" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Touch Calculator</text>
+<rect x="652" y="96" width="192" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="748.0" y="126" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Enviro Monitor</text>
+<rect x="856" y="96" width="192" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="952.0" y="126" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Motor Control</text>
+<path d="M 550.0 160 L 550.0 180" stroke="#3DDC84" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="40" y="190" fill="#3DDC84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="1">SERVICE / SCHEDULER</text>
+<rect x="40" y="206" width="192" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="136.0" y="230" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">SysTick RTOS-lite</text>
+<text x="136.0" y="248" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">loop</text>
+<rect x="244" y="206" width="192" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="340.0" y="236" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Display Multiplexer</text>
+<rect x="448" y="206" width="192" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="544.0" y="236" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Touchpad Scanner</text>
+<rect x="652" y="206" width="192" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="748.0" y="236" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">I2C Service</text>
+<rect x="856" y="206" width="192" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="952.0" y="236" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">SPI Service</text>
+<path d="M 550.0 270 L 550.0 290" stroke="#3DDC84" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="40" y="300" fill="#3DDC84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="1">DEVICE DRIVERS</text>
+<rect x="40" y="316" width="158" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="119.0" y="346" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">GPIO</text>
+<rect x="210" y="316" width="158" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="289.0" y="346" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Timer/PWM</text>
+<rect x="380" y="316" width="158" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="459.0" y="346" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">ADC</text>
+<rect x="550" y="316" width="158" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="629.0" y="346" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">I2C LCD/IO</text>
+<rect x="720" y="316" width="158" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="799.0" y="346" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">SPI Sensor</text>
+<rect x="890" y="316" width="158" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="969.0" y="346" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Touchpad</text>
+<path d="M 550.0 380 L 550.0 400" stroke="#3DDC84" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="40" y="410" fill="#3DDC84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="1">HARDWARE</text>
+<rect x="40" y="426" width="192" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="136.0" y="456" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">STM32 Cortex-M</text>
+<rect x="244" y="426" width="192" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="340.0" y="456" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">RGB LEDs + Motion</text>
+<rect x="448" y="426" width="192" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="544.0" y="456" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">BME680</text>
+<rect x="652" y="426" width="192" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="748.0" y="456" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Motor + Encoder</text>
+<rect x="856" y="426" width="192" height="56" rx="10" fill="#162235" stroke="#3DDC84" stroke-opacity="0.55"/>
+<text x="952.0" y="456" text-anchor="middle" fill="#E8EEF7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">LCD + Buttons</text>
+</svg>

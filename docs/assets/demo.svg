@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280">
+  <rect width="900" height="280" fill="#0B1220"/>
+  <text x="28" y="36" fill="#3DDC84" font-family="Segoe UI, Helvetica, Arial" font-size="16" letter-spacing="2">DEMO · COOPERATIVE SCHEDULER LOOP</text>
+  <g font-family="Segoe UI, Helvetica, Arial" font-size="14" fill="#E8EEF7">
+    <rect id="a1" x="40" y="70" width="140" height="50" rx="8" fill="#162235" stroke="#3DDC84"/>
+    <text x="110" y="100" text-anchor="middle">Task_Alarm</text>
+    <rect id="a2" x="200" y="70" width="140" height="50" rx="8" fill="#162235" stroke="#3DDC84"/>
+    <text x="270" y="100" text-anchor="middle">Task_Game</text>
+    <rect id="a3" x="360" y="70" width="140" height="50" rx="8" fill="#162235" stroke="#3DDC84"/>
+    <text x="430" y="100" text-anchor="middle">Task_Calc</text>
+    <rect id="a4" x="520" y="70" width="150" height="50" rx="8" fill="#162235" stroke="#3DDC84"/>
+    <text x="595" y="100" text-anchor="middle">Task_Enviro</text>
+    <rect id="a5" x="690" y="70" width="150" height="50" rx="8" fill="#162235" stroke="#3DDC84"/>
+    <text x="765" y="100" text-anchor="middle">Task_Motor</text>
+  </g>
+  <rect x="40" y="160" width="820" height="70" rx="10" fill="#121C2F" stroke="rgba(61,220,132,0.35)"/>
+  <text x="60" y="192" fill="#9AA8BC" font-family="Segoe UI, Helvetica, Arial" font-size="14">Housekeeping: UpdateIOExpanders → UpdateDisplay → ScanTouchpad → ServiceI2C → WaitForSysTick → ServiceSPI</text>
+  <text x="60" y="214" fill="#6E7C90" font-family="Segoe UI, Helvetica, Arial" font-size="12">Non-blocking FSMs + interrupt callbacks · 1ms SysTick cadence</text>
+  <circle cx="70" cy="100" r="6" fill="#3DDC84">
+    <animate attributeName="cx" values="70;230;390;560;730;70" dur="4s" repeatCount="indefinite"/>
+  </circle>
+</svg>
